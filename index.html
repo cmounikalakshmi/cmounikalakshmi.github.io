@@ -20,7 +20,7 @@
     .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.chip{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:7px 12px;font-size:.87rem;color:#334155;font-weight:600}
     .timeline{border-left:2px solid #c7d2fe;padding-left:22px;margin-left:7px}.timeline .card{position:relative}.timeline .card:before{content:"";position:absolute;width:12px;height:12px;background:var(--brand);border:4px solid #e0e7ff;border-radius:50%;left:-32px;top:27px}.meta{color:var(--brand);font-weight:700;font-size:.88rem;margin-bottom:5px}.list{padding-left:19px;color:#526078;margin:12px 0 0}.list li{margin:6px 0}.project-note{font-size:.85rem;color:#64748b;margin-top:12px}
     .highlight{background:linear-gradient(120deg,#1e1b4b,#312e81);color:#fff;border-radius:20px;padding:28px}.highlight p{color:#dbeafe;margin:6px 0 0}.highlight strong{font-size:1.7rem}
-    .contact{background:#eef2ff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-item{background:#fff;border:1px solid #dbe3f3;border-radius:14px;padding:16px}.contact-item small{display:block;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.08em}.contact-item a,.contact-item span{font-weight:700;overflow-wrap:anywhere}
+    .contact{background:#eef2ff}.contact-grid{display:flex;flex-wrap:wrap;gap:14px}.contact-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:160px;padding:13px 20px;border-radius:11px;background:var(--brand);border:1px solid var(--brand);color:#fff;font-weight:750;transition:transform .2s,box-shadow .2s}.contact-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #17203320}.contact-btn.secondary{background:#fff;color:var(--ink);border-color:#cbd5e1}
     footer{padding:25px 0;color:#64748b;text-align:center;font-size:.88rem}
     @media(max-width:700px){.navlinks{display:none}.hero{padding:68px 0 58px}.grid,.contact-grid{grid-template-columns:1fr}section{padding:54px 0}}
   </style>
@@ -71,10 +71,10 @@
 
     <section class="contact" id="contact"><div class="wrap"><div class="section-head"><span class="kicker">Contact</span><h2>Let's connect</h2><p>For opportunities in software testing and quality engineering, feel free to reach out.</p></div>
       <div class="contact-grid">
-        <div class="contact-item"><small>Email</small><a href="mailto:mounich234@gmail.com">mounich234@gmail.com</a></div>
-        <div class="contact-item"><small>LinkedIn</small><a href="https://www.linkedin.com/in/mounika-lakshmi-cheemakurthy-9b4a50239/" target="_blank" rel="noopener noreferrer">View my LinkedIn profile</a></div>
-        <div class="contact-item"><small>GitHub</small><span>https://github.com/cmounikalakshmi</span></div>
-        <div class="contact-item"><small>Resume</small><span>https://cmounikalakshmi.github.io/Mounika_Lakshmi_Resume.pdf</span></div>
+        <a class="contact-btn" href="https://www.linkedin.com/in/mounika-lakshmi-cheemakurthy-9b4a50239/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        <a class="contact-btn secondary" href="mailto:mounich234@gmail.com">Email Me</a>
+        <a class="contact-btn" href="Mounika_Lakshmi_Resume.pdf" target="_blank" rel="noopener noreferrer" download>Download Resume</a>
+        <a class="contact-btn secondary" href="https://github.com/cmounikalakshmi" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
       </div>
     </div></section>
   </main>
